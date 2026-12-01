@@ -1,0 +1,29 @@
+## Workflow
+### Should have a name
+
+name: Hello
+
+## On tells when the workflow should run
+on:
+  workflow_dispatch: 
+
+## Jobs - tells what the workflow should do, there can be more than one job
+### Should be inside the workflow
+
+jobs:
+  say-hello:
+  # Creates an Ephemeral Container with ubuntu running
+  # Container banake dega and test krke khud hi delete kar dega
+    runs-on: ubuntu-latest
+
+    # That ephemeral container will have steps to execute, hence name those steps and use run: run has the command
+    
+    steps:
+      - name: Say hello to new user
+        run: echo "Hello friends"
+
+## Steps
+### Should be inside jobs
+
+## Actions
+### Should be inside the steps
